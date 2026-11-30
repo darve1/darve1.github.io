@@ -1,5 +1,6 @@
 ---
 title: "함수 프롤로그와 에필로그"
+date: 2026-11-12 13:33:15 +0900
 description: "함수가 시작할 때 스택 프레임을 만들고 끝날 때 정리하는 프롤로그·에필로그를 gdb로 확인해 봅니다"
 categories: ["공부", "System Hacking"]
 tags: [pwnable, system-hacking, assembly, stack-frame]
